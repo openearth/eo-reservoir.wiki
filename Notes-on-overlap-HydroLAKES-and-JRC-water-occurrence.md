@@ -1,0 +1,3 @@
+* HydroLAKES pour point coordinates are mostly near edge of HydroLAKES polygon (http://hydrosheds.org/images/inpages/HydroLAKES_TechDoc_v10.pdf), less likely to intersect JRC occurrence.
+* Our developed algorithm to derive point inside polygon via .fastDistanceTransform() more likely to intersect JRC occurrence
+* Some HydroLAKES are still missed in JRC, e.g. near Death Valley [-116.93023681640625,36.52701892901985] (https://code.earthengine.google.com/80659adc497e68179b11d6c72a1407c8)
